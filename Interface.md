@@ -1,1 +1,1 @@
-![Interface Diagram](https://github.com/moevm/adfmp19-quizlet/raw/master/usecase.jpg)
+![Interface Diagram](https://raw.githubusercontent.com/moevm/adfmp19-quizlet/ece7a6a605e03f4f08159e0799145c5ddf46ecd6/usecase.jpg)
